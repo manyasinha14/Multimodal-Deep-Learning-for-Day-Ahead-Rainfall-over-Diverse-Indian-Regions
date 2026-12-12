@@ -9,6 +9,7 @@ sources that are available in real time, with their real publication delays. Fiv
 (Open-Meteo), IMD rain-gauge grids, **NASA GPM IMERG** satellite precipitation, NASA POWER precipitation / cloud /
 solar (CERES) and MODIS imagery. The live page therefore feeds the
 model exactly the kind of inputs it learned from — nothing is estimated.
+
 **Try the live-demo**- https://multimodalrainfallforecast.streamlit.app/
 
 
